@@ -2819,7 +2819,7 @@ GameObject:
   - component: {fileID: 131557575}
   m_Layer: 0
   m_Name: Collision (20)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3503,7 +3503,7 @@ GameObject:
   - component: {fileID: 163272121}
   m_Layer: 0
   m_Name: Collision (5)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4101,7 +4101,7 @@ GameObject:
   - component: {fileID: 195943969}
   m_Layer: 0
   m_Name: Collision (28)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4785,7 +4785,7 @@ GameObject:
   - component: {fileID: 208594901}
   m_Layer: 0
   m_Name: Collision (40)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5873,7 +5873,7 @@ GameObject:
   - component: {fileID: 256274051}
   m_Layer: 0
   m_Name: Collision (25)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6193,7 +6193,7 @@ GameObject:
   - component: {fileID: 263339984}
   m_Layer: 0
   m_Name: Collision (39)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7399,7 +7399,7 @@ GameObject:
   - component: {fileID: 318661076}
   m_Layer: 0
   m_Name: Collision (32)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7901,7 +7901,7 @@ GameObject:
   - component: {fileID: 334252900}
   m_Layer: 0
   m_Name: Collision (19)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8221,7 +8221,7 @@ GameObject:
   - component: {fileID: 340740263}
   m_Layer: 0
   m_Name: Collision (34)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -9087,7 +9087,7 @@ GameObject:
   - component: {fileID: 367514809}
   m_Layer: 0
   m_Name: Collision (35)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -9542,10 +9542,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Boost
+  m_text: Boost!
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: 125cb55b44b24c4393181402bc6200e6, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -9751,6 +9751,7 @@ MonoBehaviour:
   currentSpeed: 5
   boostSpeed: 10
   regularSpeed: 5
+  boostText: {fileID: 390925090}
 --- !u!4 &399466703
 Transform:
   m_ObjectHideFlags: 0
@@ -16096,7 +16097,7 @@ GameObject:
   - component: {fileID: 462257817}
   m_Layer: 0
   m_Name: Collision (33)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -21199,7 +21200,7 @@ GameObject:
   - component: {fileID: 662340896}
   m_Layer: 0
   m_Name: Collision (11)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -22529,7 +22530,7 @@ GameObject:
   - component: {fileID: 718630795}
   m_Layer: 0
   m_Name: Collision (43)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -22849,7 +22850,7 @@ GameObject:
   - component: {fileID: 728407632}
   m_Layer: 0
   m_Name: Collision (12)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -23078,7 +23079,7 @@ GameObject:
   - component: {fileID: 740241636}
   m_Layer: 0
   m_Name: Collision (13)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -24006,7 +24007,7 @@ GameObject:
   - component: {fileID: 806263710}
   m_Layer: 0
   m_Name: Collision (18)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -25267,7 +25268,7 @@ GameObject:
   - component: {fileID: 872905044}
   m_Layer: 0
   m_Name: Collision (38)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -26497,7 +26498,7 @@ GameObject:
   - component: {fileID: 957828440}
   m_Layer: 0
   m_Name: Collision (31)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -27363,7 +27364,7 @@ GameObject:
   - component: {fileID: 994338179}
   m_Layer: 0
   m_Name: Collision (1)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -28229,7 +28230,7 @@ GameObject:
   - component: {fileID: 1040162010}
   m_Layer: 0
   m_Name: Collision (15)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -30377,7 +30378,7 @@ GameObject:
   - component: {fileID: 1115043401}
   m_Layer: 0
   m_Name: Collision (2)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -31305,7 +31306,7 @@ GameObject:
   - component: {fileID: 1159010486}
   m_Layer: 0
   m_Name: Collision (29)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -31807,7 +31808,7 @@ GameObject:
   - component: {fileID: 1181454548}
   m_Layer: 0
   m_Name: Collision (10)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -34009,7 +34010,7 @@ GameObject:
   - component: {fileID: 1278835048}
   m_Layer: 0
   m_Name: Collision (16)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -34755,7 +34756,7 @@ GameObject:
   - component: {fileID: 1329237141}
   m_Layer: 0
   m_Name: Collision (9)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -36258,7 +36259,7 @@ GameObject:
   - component: {fileID: 1373913666}
   m_Layer: 0
   m_Name: Collision
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -37033,7 +37034,7 @@ GameObject:
   - component: {fileID: 1410500895}
   m_Layer: 0
   m_Name: Collision (21)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -38736,7 +38737,7 @@ GameObject:
   - component: {fileID: 1475555507}
   m_Layer: 0
   m_Name: Collision (30)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -39602,7 +39603,7 @@ GameObject:
   - component: {fileID: 1518308421}
   m_Layer: 0
   m_Name: Collision (41)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -41713,7 +41714,7 @@ GameObject:
   - component: {fileID: 1652234948}
   m_Layer: 0
   m_Name: Collision (26)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -43369,7 +43370,7 @@ GameObject:
   - component: {fileID: 1769084723}
   m_Layer: 0
   m_Name: Collision (7)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -44115,7 +44116,7 @@ GameObject:
   - component: {fileID: 1790107305}
   m_Layer: 0
   m_Name: Collision (37)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -44344,7 +44345,7 @@ GameObject:
   - component: {fileID: 1795036242}
   m_Layer: 0
   m_Name: Collision (24)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -44846,7 +44847,7 @@ GameObject:
   - component: {fileID: 1809388306}
   m_Layer: 0
   m_Name: Collision (22)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -45712,7 +45713,7 @@ GameObject:
   - component: {fileID: 1848215968}
   m_Layer: 0
   m_Name: Collision (3)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -45941,7 +45942,7 @@ GameObject:
   - component: {fileID: 1858922180}
   m_Layer: 0
   m_Name: Collision (36)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -46807,7 +46808,7 @@ GameObject:
   - component: {fileID: 1880405731}
   m_Layer: 0
   m_Name: Collision (17)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -47218,7 +47219,7 @@ GameObject:
   - component: {fileID: 1884637338}
   m_Layer: 0
   m_Name: Collision (42)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -47956,7 +47957,7 @@ GameObject:
   - component: {fileID: 1932841365}
   m_Layer: 0
   m_Name: Collision (8)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -48788,7 +48789,7 @@ GameObject:
   - component: {fileID: 1974281712}
   m_Layer: 0
   m_Name: Collision (23)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -49017,7 +49018,7 @@ GameObject:
   - component: {fileID: 1978453414}
   m_Layer: 0
   m_Name: Collision (6)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -49610,7 +49611,7 @@ GameObject:
   - component: {fileID: 2014151763}
   m_Layer: 0
   m_Name: Collision (4)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -49839,7 +49840,7 @@ GameObject:
   - component: {fileID: 2022500355}
   m_Layer: 0
   m_Name: Collision (27)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -50250,7 +50251,7 @@ GameObject:
   - component: {fileID: 2045325954}
   m_Layer: 0
   m_Name: Collision (14)
-  m_TagString: Untagged
+  m_TagString: WorldCollision
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
